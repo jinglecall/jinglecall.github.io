@@ -60,3 +60,4 @@ table{border-collapse:collapse;width:100%;min-width:520px;font-size:16px}td,th{b
 .formular input:focus-visible,.formular textarea:focus-visible,.formular button:focus-visible{outline:3px solid var(--rot);outline-offset:2px}
 .formular button{justify-self:start;font:800 18px/1.2 Nunito,sans-serif;color:#fff;background:var(--rot);border:0;border-radius:99px;padding:15px 28px;cursor:pointer}.formular button:disabled{opacity:.6}
 .formular .falle{position:absolute;left:-9999px}.formular .gut{color:#1f6b2a;font-weight:800}.formular .schlecht{color:#a8212b;font-weight:800}
+.privat h2{font-size:clamp(32px,5vw,52px);max-width:18ch}.privat .gross{font-size:clamp(18px,2.2vw,22px);max-width:46ch;margin-top:16px}.held .ohne{font-weight:800}
